@@ -1,0 +1,23 @@
+# sheldon 插件清单（顺序 = 加载顺序）
+# 加插件：在 [plugins] 里加一行，然后 `sheldon lock --update` 并提交 plugins.lock
+shell = "zsh"
+
+[plugins.zsh-completions]
+github = "zsh-users/zsh-completions"
+
+[plugins.zsh-autosuggestions]
+github = "zsh-users/zsh-autosuggestions"
+
+[plugins.zsh-history-substring-search]
+github = "zsh-users/zsh-history-substring-search"
+
+[plugins.zsh-you-should-use]
+github = "MichaelAquilina/zsh-you-should-use"
+
+# fuzzy 补全菜单：compinit 已在 sheldon 之前跑过
+[plugins.fzf-tab]
+github = "Aloxaf/fzf-tab"
+
+# 语法高亮必须最后加载
+[plugins.zsh-syntax-highlighting]
+github = "zsh-users/zsh-syntax-highlighting"
